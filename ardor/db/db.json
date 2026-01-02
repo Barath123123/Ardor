@@ -1,0 +1,213 @@
+{
+  "profiles": [
+    {
+      "id": 101,
+      "username": "momzz_boii",
+      "profile_pic": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": 102,
+      "username": "kawori_miyazono",
+      "profile_pic": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": 103,
+      "username": "monslinnnn",
+      "profile_pic": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": 104,
+      "username": "alen_walker",
+      "profile_pic": "https://i.pravatar.cc/150?img=4"
+    },
+    {
+      "id": 105,
+      "username": "travel_with_anu",
+      "profile_pic": "https://i.pravatar.cc/150?img=7"
+    },
+    {
+      "id": 106,
+      "username": "gigga_nigga",
+      "profile_pic": "https://i.pravatar.cc/150?img=6"
+    },
+    {
+      "id": 107,
+      "username": "Janda_abisha",
+      "profile_pic": "https://i.pravatar.cc/150?img=5"
+    },
+    {
+      "id": 108,
+      "username": "vladmir",
+      "profile_pic": "https://i.pravatar.cc/150?img=8"
+    },
+    {
+      "id": 109,
+      "username": "nature_siya",
+      "profile_pic": "https://i.pravatar.cc/150?img=9"
+    },
+    {
+      "id": 110,
+      "username": "music_laya",
+      "profile_pic": "https://i.pravatar.cc/150?img=10"
+    }
+  ],
+
+  "posts": [
+    {
+      "id": 1,
+      "userId": 101,
+      "image": "https://picsum.photos/600/800?random=1",
+      "caption": "A ocean view ✨☀️",
+      "likes": 120,
+      "comments": [
+        { "user": "meena_01", "comment": "So beautiful!" },
+        { "user": "rahul_xyz", "comment": "Vibing!" }
+      ],
+      "timestamp": "2024-11-20T08:30:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 102,
+      "image": "https://picsum.photos/600/800?random=2",
+      "caption": "New country new era 🎨✨",
+      "likes": 340,
+      "comments": [
+        { "user": "kavin", "comment": "Masterpiece 🔥" },
+        { "user": "varsha", "comment": "Love this!" }
+      ],
+      "timestamp": "2024-11-20T10:45:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 103,
+      "image": "https://picsum.photos/600/800?random=3",
+      "caption": "beauty of mother nature 🌅",
+      "likes": 890,
+      "comments": [
+        { "user": "rahul", "comment": "Insane view!" },
+        { "user": "megha", "comment": "Take me with you 🥺" }
+      ],
+      "timestamp": "2024-11-19T17:22:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 104,
+      "image": "https://picsum.photos/600/800?random=4",
+      "caption": "Trip with companion 😍🔥",
+      "likes": 560,
+      "comments": [
+        { "user": "arjun", "comment": "My favourite!" },
+        { "user": "bala", "comment": "Food goals 🤤" }
+      ],
+      "timestamp": "2024-11-19T13:10:00Z"
+    },
+    {
+      "id": 5,
+      "userId": 105,
+      "image": "https://picsum.photos/600/800?random=5",
+      "caption": "music therapy💪🔥",
+      "likes": 760,
+      "comments": [
+        { "user": "vishal", "comment": "Beast mode!" }
+      ],
+      "timestamp": "2024-11-18T06:50:00Z"
+    },
+    {
+      "id": 6,
+      "userId": 106,
+      "image": "https://picsum.photos/600/800?random=6",
+      "caption": "Movie night 🎬✨",
+      "likes": 120,
+      "comments": [
+        { "user": "ramya", "comment": "Which movie??" }
+      ],
+      "timestamp": "2024-11-18T21:10:00Z"
+    },
+    {
+      "id": 7,
+      "userId": 107,
+      "image": "https://picsum.photos/600/800?random=7",
+      "caption": "making a new ritual place for janda⚡",
+      "likes": 410,
+      "comments": [
+        { "user": "kevin", "comment": "Waiting for demo!" }
+      ],
+      "timestamp": "2024-11-18T11:00:00Z"
+    },
+    {
+      "id": 8,
+      "userId": 108,
+      "image": "https://picsum.photos/600/800?random=8",
+      "caption": "Green & peaceful 🍃✨",
+      "likes": 950,
+      "comments": [
+        { "user": "kiran", "comment": "Amazing shot!" },
+        { "user": "arav", "comment": "Wallpaper material 😍" }
+      ],
+      "timestamp": "2024-11-17T16:55:00Z"
+    },
+    {
+      "id": 9,
+      "userId": 109,
+      "image": "https://picsum.photos/600/800?random=9",
+      "caption": "Game day ⚽🔥",
+      "likes": 530,
+      "comments": [
+        { "user": "sathish", "comment": "Good luck bro!" }
+      ],
+      "timestamp": "2024-11-17T09:20:00Z"
+    },
+    {
+      "id": 10,
+      "userId": 110,
+      "image": "https://picsum.photos/600/800?random=10",
+      "caption": "Music is therapy 🎶✨",
+      "likes": 320,
+      "comments": [
+        { "user": "dharsha", "comment": "So true!" }
+      ],
+      "timestamp": "2024-11-16T20:00:00Z"
+    }
+  ],
+
+  "stories": [
+    {
+      "id": 1,
+      "userId": 101,
+      "image": "https://picsum.photos/400/600?random=20",
+      "timestamp": "2024-11-20T07:00:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 102,
+      "image": "https://picsum.photos/400/600?random=21",
+      "timestamp": "2024-11-20T09:00:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 103,
+      "image": "https://picsum.photos/400/600?random=22",
+      "timestamp": "2024-11-19T15:00:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 104,
+      "image": "https://picsum.photos/400/600?random=23",
+      "timestamp": "2024-11-19T11:00:00Z"
+    },
+    {
+      "id": 5,
+      "userId": 105,
+      "image": "https://picsum.photos/400/600?random=24",
+      "timestamp": "2024-11-18T20:00:00Z"
+    },
+    {
+      "id": 6,
+      "userId": 106,
+      "image": "https://picsum.photos/400/600?random=25",
+      "timestamp": "2024-11-18T10:30:00Z"
+    }
+  ],
+
+  "suggestions": []
+}
